@@ -1,0 +1,6 @@
+{
+  "name": "Malcolm NSM",
+  "description": "Unified network security monitoring dashboard for ingesting, normalizing, correlating, and analyzing Zeek, Suricata, and Snort logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
